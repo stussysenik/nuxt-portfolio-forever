@@ -1,0 +1,14 @@
+{
+  "name": "nuxt-portfolio-forever-monorepo",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "oxlint -D all"
+  },
+  "devDependencies": {
+    "turbo": "latest",
+    "oxlint": "latest"
+  },
+  "packageManager": "pnpm@9.0.0"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "web",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "class-variance-authority": "^0.7.1",
+    "cva": "latest",
+    "nuxt": "^4.4.8",
+    "temporal-polyfill": "latest",
+    "vue": "^3.5.38",
+    "vue-router": "^5.1.0",
+    "xstate": "latest"
+  },
+  "devDependencies": {
+    "@unocss/nuxt": "latest",
+    "@unocss/preset-attributify": "latest",
+    "@unocss/preset-typography": "latest",
+    "@unocss/preset-wind": "latest",
+    "unocss": "latest"
+  }
+}

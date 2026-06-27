@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "chrome": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-puppeteer"
+      ]
+    },
+    "mdn": {
+      "type": "sse",
+      "url": "https://mcp.mdn.mozilla.net/"
+    }
+  }
+}
