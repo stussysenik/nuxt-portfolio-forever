@@ -10,9 +10,9 @@
 - [x] Build the proof-of-concept Set-Theory `DraggableDonut.vue` using HTML5 Canvas for 120fps. (Verified 120fps and fixed GC spikes via Chrome DevTools trace).
 
 ## Phase 2: State Machinery & Temporal
-- [ ] Implement `XState 5` machine for Theme Switcher (Light / Dark / Terminal).
-- [ ] Implement `XState 5` machine for Command Palette (Idle / Open / Navigating).
-- [ ] Setup `Temporal` API for precise date math inside the `/cv` components.
+- [x] Implement `XState 5` machine for Theme Switcher (Light / Dark / Terminal).
+- [x] Implement `XState 5` machine for Command Palette (Idle / Open / Navigating).
+- [x] Setup `Temporal` API for precise date math inside the `/cv` components.
 
 ## Phase 3: The Lit Design System Injection
 - [ ] Initialize/link the Lit components package.
@@ -29,9 +29,12 @@
 - [x] **Data & Styling Layer**: Port `src/lib/data` and `src/lib/styles` to Nuxt `utils/`.
 - [x] **Home (`/`)**: Port the SvelteKit `+page.svelte` (Hero section, snap scrolling feed, heat-map chips) to Nuxt `pages/index.vue`.
 - [x] **Components**: Port UI components (`InstitutionCard`, `ProcessCycle`, `PhotoGrid`, `AsciiDonut`) to Vue 3.
-- [ ] **Works (`/works`)**: Build iframe embed components and `<x-card>` grids.
-- [ ] **CV (`/cv`)**: Implement `<InstitutionCard>` popovers and Temporal exact-duration strings.
-- [ ] **Process (`/process`)**: Polish the `DraggableDonut` on a dedicated interactive Cartesian plane page.
+- [x] **Works (`/works`)**: Build iframe embed components and `<x-card>` grids.
+- [x] **CV (`/cv`)**: Implement `<InstitutionCard>` popovers and Temporal exact-duration strings.
+- [x] **Process (`/process`)**: Polish the `DraggableDonut` on a dedicated interactive Cartesian plane page.
+- [x] **Blog (`/blog`)**: Ported markdown parsing and note lists with backlinks logic.
+- [x] **Labs (`/labs`)**: Ported experiment list and layout.
+- [x] **OS (`/os`)**: Ported interactive terminal/window management overlay.
 
 ## Phase 6: Final Polish
 - [ ] Micro-animations tuning using GSAP and native CSS `transform3d`.
